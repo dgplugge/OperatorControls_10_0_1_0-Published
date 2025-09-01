@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1254724A-E0B3-4033-A38F-69FA2C36B758}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>RunTrackerPresenter</RootNamespace>
+    <AssemblyName>RunTrackerPresenter</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>RunTrackerPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>RunTrackerPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DBRunTrackerPresenter.vb" />
+    <Compile Include="FcsRunTrackerScanPresenter.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PersistentXmlList.vb" />
+    <Compile Include="RunTrackerPresenter.vb" />
+    <Compile Include="DivaTrackerScanPresenter.vb" />
+    <Compile Include="TrackerConfigPresenter.vb" />
+    <Compile Include="WatchersDataSet.Designer.vb">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="WatchersDataSet.vb">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="WatchersDataSet.xsc">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="WatchersDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>WatchersDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="WatchersDataSet.xss">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DBAccessModel\DBAccessModel.vbproj">
+      <Project>{9f3db4fa-d99e-410c-a181-af63316c9c64}</Project>
+      <Name>DBAccessModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBFcsRunsModel\DBFcsRunsModel.vbproj">
+      <Project>{4b87bc3c-5aa9-4f85-ae93-5e0d1a65bdcc}</Project>
+      <Name>DBFcsRunsModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBTableClasses\DBTableClasses.vbproj">
+      <Project>{c552f330-71e8-4995-a157-8ad17a4d63ab}</Project>
+      <Name>DBTableClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsFileInfo\FcsFileInfo.vbproj">
+      <Project>{e0667793-1a72-47a5-9b4e-a86565ead403}</Project>
+      <Name>FcsFileInfo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsRunConfigModel\FcsRunConfigModel.vbproj">
+      <Project>{de0caa77-2a1f-4bea-9ea7-1cddcece55db}</Project>
+      <Name>FcsRunConfigModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsRunServerLibrary\FcsRunServerLibrary.vbproj">
+      <Project>{8ef2466a-bf8d-4f96-b838-bbf63d8c92d2}</Project>
+      <Name>FcsRunServerLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsRunWatcherNETFrameworkModel\FcsRunWatcherNETFrameworkModel.vbproj">
+      <Project>{a190ca66-c9ee-4f72-ba9b-3a630398c77d}</Project>
+      <Name>FcsRunWatcherNETFrameworkModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FCS_Classes\FCS_Classes.vbproj">
+      <Project>{b2f593be-ced0-4bfe-87ef-46d85c2d2770}</Project>
+      <Name>FCS_Classes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupLibrary\FlowLabGroupLibrary.vbproj">
+      <Project>{50c1f76f-a338-482e-b2f6-2cdbb0db43ec}</Project>
+      <Name>FlowLabGroupLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HelperClasses\HelperClasses.vbproj">
+      <Project>{b08403e2-a086-4e89-b2a3-d6f84db67261}</Project>
+      <Name>HelperClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonDatabaseModel\IsilonDatabaseModel.vbproj">
+      <Project>{f5d2d2ae-6568-445b-acf0-81f7793c7d48}</Project>
+      <Name>IsilonDatabaseModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonModel\IsilonModel.vbproj">
+      <Project>{05befe0c-f8c6-4528-8e16-cceddfb2290f}</Project>
+      <Name>IsilonModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OneTimeMessageClass\OneTimeMessageClass.vbproj">
+      <Project>{b44e1c98-38b9-4900-a7e5-9c8b0c9989b5}</Project>
+      <Name>OneTimeMessageClass</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OrmCytometerInfoModel\OrmCytometerInfoModel.vbproj">
+      <Project>{f8e6d33b-888b-4dfb-8e06-c3ea391337c4}</Project>
+      <Name>OrmCytometerInfoModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ORMFcsRunsModel\ORMFcsRunsModel.vbproj">
+      <Project>{75038395-a8dd-4e85-852d-6c224307cef9}</Project>
+      <Name>ORMFcsRunsModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OrmTrackerModel\OrmTrackerModel.vbproj">
+      <Project>{5a54a6f9-181e-4491-835f-8f0d81fa6686}</Project>
+      <Name>OrmTrackerModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReservedRunsModel\ReservedRunsModel.vbproj">
+      <Project>{518e1b03-1425-45c0-9c41-5071b2720b19}</Project>
+      <Name>ReservedRunsModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RunTrackerLogModel\RunTrackerLogModel.vbproj">
+      <Project>{55ed14ea-30a1-469b-8b38-218d35780496}</Project>
+      <Name>RunTrackerLogModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RunTrackerModel\RunTrackerModel.vbproj">
+      <Project>{b6a6b6ba-45d0-49cf-bda3-4bd0fbb40d52}</Project>
+      <Name>RunTrackerModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RunTrackerView\RunTrackerView.vbproj">
+      <Project>{88c38481-0f24-4a00-81b5-970d3c54fd5e}</Project>
+      <Name>RunTrackerView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SoftwareSelectorModel\SoftwareSelectorModel.vbproj">
+      <Project>{06e858ea-9b57-4381-aaeb-bf976a97f387}</Project>
+      <Name>SoftwareSelectorModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UtilityHubClass\UtilityHubClass.vbproj">
+      <Project>{5f6a1a7f-dd41-428e-b592-681d23753b3f}</Project>
+      <Name>UtilityHubClass</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

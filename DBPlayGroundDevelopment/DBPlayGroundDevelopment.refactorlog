@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="9cef510e-1de0-40fd-92a7-851af3f9575b" ChangeDateTime="02/08/2022 15:59:38">
+    <Property Name="ElementName" Value="[dbo].[FcsRunsRecentByUser].[RunDate]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[FcsRunsRecentByUser]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="RunNum" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7db50cf0-8f62-4c87-bc33-824dd89ee68b" ChangeDateTime="02/08/2022 16:01:25">
+    <Property Name="ElementName" Value="[dbo].[FcsRunsRecentByUser].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[FcsRunsRecentByUser]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="FcsRunsRecentByUserId" />
+  </Operation>
+</Operations>

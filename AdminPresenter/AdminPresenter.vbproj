@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5A065EDE-DC4D-4DDB-8C35-D00F04B93F44}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>AdminPresenter</RootNamespace>
+    <AssemblyName>AdminPresenter</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>AdminPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>AdminPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminHubPresenter.vb" />
+    <Compile Include="DatabaseConfigPresenter.vb" />
+    <Compile Include="DivaConfigPresenter.vb" />
+    <Compile Include="frmTestDatSet.Designer.vb">
+      <DependentUpon>frmTestDatSet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTestDatSet.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PersistentXmlList.vb" />
+    <Compile Include="TrackerConfigPresenter.vb" />
+    <Compile Include="WatchersDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="WatchersDataSet.vb">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmTestDatSet.resx">
+      <DependentUpon>frmTestDatSet.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="WatchersDataSet.xsc">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="WatchersDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>WatchersDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="WatchersDataSet.xss">
+      <DependentUpon>WatchersDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AdminModel\AdminModel.vbproj">
+      <Project>{f6f9aa12-2463-4474-811c-59719e28fefc}</Project>
+      <Name>AdminModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AdminView\AdminView.vbproj">
+      <Project>{eef34707-8070-41fa-81e1-53ac74906dcc}</Project>
+      <Name>AdminView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ChecksumDivaPresenter\ChecksumDivaPresenter.vbproj">
+      <Project>{c4e9166d-9d4d-4bff-b752-cc60ad19402c}</Project>
+      <Name>ChecksumDivaPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CytometerSchedulePresenter\CytometerSchedulePresenter.vbproj">
+      <Project>{be12aa6c-2182-4252-b812-9af1dc63dacf}</Project>
+      <Name>CytometerSchedulePresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBAccessModel\DBAccessModel.vbproj">
+      <Project>{9f3db4fa-d99e-410c-a181-af63316c9c64}</Project>
+      <Name>DBAccessModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBDivaModel\DBDivaModel.vbproj">
+      <Project>{42fa3ebe-9ba4-4276-9efd-fba4be1d6b51}</Project>
+      <Name>DBDivaModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBMaintenanceModel\DBMaintenanceModel.vbproj">
+      <Project>{33b08548-1990-4ae7-9029-1c667b5fdea8}</Project>
+      <Name>DBMaintenanceModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DBTableClasses\DBTableClasses.vbproj">
+      <Project>{c552f330-71e8-4995-a157-8ad17a4d63ab}</Project>
+      <Name>DBTableClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaRestoreModel\DivaRestoreModel.vbproj">
+      <Project>{A435504C-E532-4BFF-B81B-761CD9C6B314}</Project>
+      <Name>DivaRestoreModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaXmlModel\DivaXmlModel.vbproj">
+      <Project>{07848C01-D206-40A5-B921-BDA641668493}</Project>
+      <Name>DivaXmlModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ExcelModel\ExcelModel.vbproj">
+      <Project>{776786b9-03f9-4bce-a4e2-7f2362d768c2}</Project>
+      <Name>ExcelModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupLibrary\FlowLabGroupLibrary.vbproj">
+      <Project>{50c1f76f-a338-482e-b2f6-2cdbb0db43ec}</Project>
+      <Name>FlowLabGroupLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupPresenter\FlowLabGroupPresenter.vbproj">
+      <Project>{f60b1340-c892-4285-bcae-a8b8d9b5efbc}</Project>
+      <Name>FlowLabGroupPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GlobalLocatePresenter\GlobalLocatePresenter.vbproj">
+      <Project>{9e6937da-0988-491a-8572-47e372fa2250}</Project>
+      <Name>GlobalLocatePresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HelperClasses\HelperClasses.vbproj">
+      <Project>{b08403e2-a086-4e89-b2a3-d6f84db67261}</Project>
+      <Name>HelperClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonDatabaseModel\IsilonDatabaseModel.vbproj">
+      <Project>{f5d2d2ae-6568-445b-acf0-81f7793c7d48}</Project>
+      <Name>IsilonDatabaseModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonTransferPresenter\IsilonTransferPresenter.vbproj">
+      <Project>{c8725ad3-5d71-4a29-b6d7-6cc78eef2416}</Project>
+      <Name>IsilonTransferPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LocalServerPresenter\LocalServerPresenter.vbproj">
+      <Project>{9ece2764-5e23-4cd8-a7bc-3f7d0337972d}</Project>
+      <Name>LocalServerPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LocalServerView\LocalServerView.vbproj">
+      <Project>{3dc6de64-00c9-4d83-bebc-6b85fa04b50b}</Project>
+      <Name>LocalServerView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OrmCytometerInfoModel\OrmCytometerInfoModel.vbproj">
+      <Project>{f8e6d33b-888b-4dfb-8e06-c3ea391337c4}</Project>
+      <Name>OrmCytometerInfoModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OrmDivaModel\OrmDivaModel.vbproj">
+      <Project>{1a57ec4a-4cc6-43b5-baf6-67f0ce238188}</Project>
+      <Name>OrmDivaModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ORMFcsRunsModel\ORMFcsRunsModel.vbproj">
+      <Project>{75038395-a8dd-4e85-852d-6c224307cef9}</Project>
+      <Name>ORMFcsRunsModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OrmTrackerModel\OrmTrackerModel.vbproj">
+      <Project>{5a54a6f9-181e-4491-835f-8f0d81fa6686}</Project>
+      <Name>OrmTrackerModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReservedRunsModel\ReservedRunsModel.vbproj">
+      <Project>{518e1b03-1425-45c0-9c41-5071b2720b19}</Project>
+      <Name>ReservedRunsModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RunTrackerModel\RunTrackerModel.vbproj">
+      <Project>{b6a6b6ba-45d0-49cf-bda3-4bd0fbb40d52}</Project>
+      <Name>RunTrackerModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RunTrackerPresenter\RunTrackerPresenter.vbproj">
+      <Project>{1254724a-e0b3-4033-a38f-69fa2c36b758}</Project>
+      <Name>RunTrackerPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServerDataStorageDatabase\ServerDataStorageDatabase.vbproj">
+      <Project>{6429d735-79fa-413a-8225-b7363fd7e96e}</Project>
+      <Name>ServerDataStorageDatabase</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServerDataStorageModel\ServerDataStorageModel.vbproj">
+      <Project>{c9fcd344-9a72-45a5-9570-7fe407c6d763}</Project>
+      <Name>ServerDataStorageModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SoftwareDatabase\SoftwareDatabase.vbproj">
+      <Project>{44d6ec8d-43e7-47ab-8aea-6ad9290c1cf6}</Project>
+      <Name>SoftwareDatabase</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SoftwarePackages\SoftwarePackages.vbproj">
+      <Project>{3023a342-ff05-4950-955b-49fa5ccfceda}</Project>
+      <Name>SoftwarePackages</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TypeLibrary\TypeLibrary.vbproj">
+      <Project>{24689fb3-03aa-4337-844b-314ccb768762}</Project>
+      <Name>TypeLibrary</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

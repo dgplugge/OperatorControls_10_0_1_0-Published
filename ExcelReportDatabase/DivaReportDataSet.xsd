@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DivaReportDataSet" targetNamespace="http://tempuri.org/DivaReportDataSet.xsd" xmlns:mstns="http://tempuri.org/DivaReportDataSet.xsd" xmlns="http://tempuri.org/DivaReportDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="FCSRunsSamplesConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="FCSRunsSamplesConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.ExcelReportDatabase.My.MySettings.GlobalReference.Default.FCSRunsSamplesConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="FullDivaTableTableAdapter" GeneratorDataComponentClassName="FullDivaTableTableAdapter" Name="FullDivaTable" UserDataComponentName="FullDivaTableTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullDivaTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        FcsUser, Rxxxxx, Cytometer, DivaYear, RunNumber, DivaYYYYMMDD, RunDate
+FROM            FullDivaTable</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="FcsUser" DataSetColumn="FcsUser" />
+              <Mapping SourceColumn="Rxxxxx" DataSetColumn="Rxxxxx" />
+              <Mapping SourceColumn="Cytometer" DataSetColumn="Cytometer" />
+              <Mapping SourceColumn="DivaYear" DataSetColumn="DivaYear" />
+              <Mapping SourceColumn="RunNumber" DataSetColumn="RunNumber" />
+              <Mapping SourceColumn="DivaYYYYMMDD" DataSetColumn="DivaYYYYMMDD" />
+              <Mapping SourceColumn="RunDate" DataSetColumn="RunDate" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullDivaTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByCustom" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByCustom" GeneratorSourceName="FillByCustom" GetMethodModifier="Public" GetMethodName="GetDataByCustom" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByCustom" UserSourceName="FillByCustom">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        TOP (100) Cytometer, DivaYYYYMMDD, DivaYear, FcsUser, RunDate, RunNumber, Rxxxxx
+FROM            FullDivaTable</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullDivaTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByTop100" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByTop100" GeneratorSourceName="FillByTop100" GetMethodModifier="Public" GetMethodName="GetDataByTop100" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByTop100" UserSourceName="FillByTop100">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        TOP (100) Cytometer, DivaYYYYMMDD, DivaYear, FcsUser, RunDate, RunNumber, Rxxxxx
+FROM            FullDivaTable</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullDivaTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByYear" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByYear" GeneratorSourceName="FillByYear" GetMethodModifier="Public" GetMethodName="GetDataByYear" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByYear" UserSourceName="FillByYear">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        FcsUser, Rxxxxx, Cytometer, DivaYear, RunNumber, DivaYYYYMMDD, RunDate
+FROM            FullDivaTable
+WHERE        (DivaYear = @Year)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Year" ColumnName="DivaYear" DataSourceName="FCSRunsSamples.dbo.FullDivaTable" DataTypeServer="varchar(4)" DbType="AnsiString" Direction="Input" ParameterName="@Year" Precision="0" ProviderType="VarChar" Scale="0" Size="4" SourceColumn="DivaYear" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="FullFcsRunsTableTableAdapter" GeneratorDataComponentClassName="FullFcsRunsTableTableAdapter" Name="FullFcsRunsTable" UserDataComponentName="FullFcsRunsTableTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullFcsRunsTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [FullFcsRunsTable] WHERE (([FullFcsRunsTableId] = @Original_FullFcsRunsTableId) AND ((@IsNull_FcsUser = 1 AND [FcsUser] IS NULL) OR ([FcsUser] = @Original_FcsUser)) AND ((@IsNull_RunName = 1 AND [RunName] IS NULL) OR ([RunName] = @Original_RunName)) AND ([CreationDate] = @Original_CreationDate) AND ([FcsRunPath] = @Original_FcsRunPath))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_FullFcsRunsTableId" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FullFcsRunsTableId" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_FcsUser" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_FcsUser" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_RunName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_RunName" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_CreationDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="CreationDate" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_FcsRunPath" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsRunPath" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [FullFcsRunsTable] ([FcsUser], [RunName], [CreationDate], [FcsRunPath]) VALUES (@FcsUser, @RunName, @CreationDate, @FcsRunPath);
+SELECT FullFcsRunsTableId, FcsUser, RunName, CreationDate, FcsRunPath FROM FullFcsRunsTable WHERE (FullFcsRunsTableId = SCOPE_IDENTITY())</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@FcsUser" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@RunName" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@CreationDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="CreationDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@FcsRunPath" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsRunPath" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        FullFcsRunsTableId, FcsUser, RunName, CreationDate, FcsRunPath
+FROM            FullFcsRunsTable</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [FullFcsRunsTable] SET [FcsUser] = @FcsUser, [RunName] = @RunName, [CreationDate] = @CreationDate, [FcsRunPath] = @FcsRunPath WHERE (([FullFcsRunsTableId] = @Original_FullFcsRunsTableId) AND ((@IsNull_FcsUser = 1 AND [FcsUser] IS NULL) OR ([FcsUser] = @Original_FcsUser)) AND ((@IsNull_RunName = 1 AND [RunName] IS NULL) OR ([RunName] = @Original_RunName)) AND ([CreationDate] = @Original_CreationDate) AND ([FcsRunPath] = @Original_FcsRunPath));
+SELECT FullFcsRunsTableId, FcsUser, RunName, CreationDate, FcsRunPath FROM FullFcsRunsTable WHERE (FullFcsRunsTableId = @FullFcsRunsTableId)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@FcsUser" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@RunName" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@CreationDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="CreationDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@FcsRunPath" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsRunPath" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_FullFcsRunsTableId" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FullFcsRunsTableId" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_FcsUser" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_FcsUser" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsUser" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_RunName" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_RunName" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="RunName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_CreationDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="CreationDate" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="AnsiString" Direction="Input" ParameterName="@Original_FcsRunPath" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="FcsRunPath" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="FullFcsRunsTableId" ColumnName="FullFcsRunsTableId" DataSourceName="FCSRunsSamples.dbo.FullFcsRunsTable" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@FullFcsRunsTableId" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="FullFcsRunsTableId" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="FullFcsRunsTableId" DataSetColumn="FullFcsRunsTableId" />
+              <Mapping SourceColumn="FcsUser" DataSetColumn="FcsUser" />
+              <Mapping SourceColumn="RunName" DataSetColumn="RunName" />
+              <Mapping SourceColumn="CreationDate" DataSetColumn="CreationDate" />
+              <Mapping SourceColumn="FcsRunPath" DataSetColumn="FcsRunPath" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="FCSRunsSamplesConnectionString (MySettings)" DbObjectName="FCSRunsSamples.dbo.FullFcsRunsTable" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillByFixed" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataByFixed" GeneratorSourceName="FillByFixed" GetMethodModifier="Public" GetMethodName="GetDataByFixed" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataByFixed" UserSourceName="FillByFixed">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        FullFcsRunsTableId, FcsUser, RunName, CreationDate, FcsRunPath
+FROM            FullFcsRunsTable
+WHERE        (FcsRunPath LIKE '%P22300031%') AND (FcsRunPath LIKE '%2018%')</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DivaReportDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DivaReportDataSet" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="DivaReportDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FullDivaTable" msprop:Generator_RowEvHandlerName="FullDivaTableRowChangeEventHandler" msprop:Generator_RowDeletedName="FullDivaTableRowDeleted" msprop:Generator_RowDeletingName="FullDivaTableRowDeleting" msprop:Generator_RowEvArgName="FullDivaTableRowChangeEvent" msprop:Generator_TablePropName="FullDivaTable" msprop:Generator_RowChangedName="FullDivaTableRowChanged" msprop:Generator_UserTableName="FullDivaTable" msprop:Generator_RowChangingName="FullDivaTableRowChanging" msprop:Generator_RowClassName="FullDivaTableRow" msprop:Generator_TableClassName="FullDivaTableDataTable" msprop:Generator_TableVarName="tableFullDivaTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FcsUser" msprop:Generator_ColumnPropNameInTable="FcsUserColumn" msprop:Generator_ColumnPropNameInRow="FcsUser" msprop:Generator_UserColumnName="FcsUser" msprop:Generator_ColumnVarNameInTable="columnFcsUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Rxxxxx" msprop:Generator_ColumnPropNameInTable="RxxxxxColumn" msprop:Generator_ColumnPropNameInRow="Rxxxxx" msprop:Generator_UserColumnName="Rxxxxx" msprop:Generator_ColumnVarNameInTable="columnRxxxxx" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cytometer" msprop:Generator_ColumnPropNameInTable="CytometerColumn" msprop:Generator_ColumnPropNameInRow="Cytometer" msprop:Generator_UserColumnName="Cytometer" msprop:Generator_ColumnVarNameInTable="columnCytometer" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DivaYear" msprop:Generator_ColumnPropNameInTable="DivaYearColumn" msprop:Generator_ColumnPropNameInRow="DivaYear" msprop:Generator_UserColumnName="DivaYear" msprop:Generator_ColumnVarNameInTable="columnDivaYear" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RunNumber" msprop:Generator_ColumnPropNameInTable="RunNumberColumn" msprop:Generator_ColumnPropNameInRow="RunNumber" msprop:Generator_UserColumnName="RunNumber" msprop:Generator_ColumnVarNameInTable="columnRunNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="DivaYYYYMMDD" msprop:Generator_ColumnPropNameInTable="DivaYYYYMMDDColumn" msprop:Generator_ColumnPropNameInRow="DivaYYYYMMDD" msprop:Generator_UserColumnName="DivaYYYYMMDD" msprop:Generator_ColumnVarNameInTable="columnDivaYYYYMMDD" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="8" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RunDate" msprop:Generator_ColumnPropNameInTable="RunDateColumn" msprop:Generator_ColumnPropNameInRow="RunDate" msprop:Generator_UserColumnName="RunDate" msprop:Generator_ColumnVarNameInTable="columnRunDate" type="xs:dateTime" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FullFcsRunsTable" msprop:Generator_RowEvHandlerName="FullFcsRunsTableRowChangeEventHandler" msprop:Generator_RowDeletedName="FullFcsRunsTableRowDeleted" msprop:Generator_RowDeletingName="FullFcsRunsTableRowDeleting" msprop:Generator_RowEvArgName="FullFcsRunsTableRowChangeEvent" msprop:Generator_TablePropName="FullFcsRunsTable" msprop:Generator_RowChangedName="FullFcsRunsTableRowChanged" msprop:Generator_RowChangingName="FullFcsRunsTableRowChanging" msprop:Generator_TableClassName="FullFcsRunsTableDataTable" msprop:Generator_RowClassName="FullFcsRunsTableRow" msprop:Generator_TableVarName="tableFullFcsRunsTable" msprop:Generator_UserTableName="FullFcsRunsTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FullFcsRunsTableId" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnPropNameInRow="FullFcsRunsTableId" msprop:Generator_ColumnPropNameInTable="FullFcsRunsTableIdColumn" msprop:Generator_ColumnVarNameInTable="columnFullFcsRunsTableId" msprop:Generator_UserColumnName="FullFcsRunsTableId" type="xs:int" />
+              <xs:element name="FcsUser" msprop:Generator_ColumnPropNameInRow="FcsUser" msprop:Generator_ColumnPropNameInTable="FcsUserColumn" msprop:Generator_ColumnVarNameInTable="columnFcsUser" msprop:Generator_UserColumnName="FcsUser" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RunName" msprop:Generator_ColumnPropNameInRow="RunName" msprop:Generator_ColumnPropNameInTable="RunNameColumn" msprop:Generator_ColumnVarNameInTable="columnRunName" msprop:Generator_UserColumnName="RunName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CreationDate" msprop:Generator_ColumnPropNameInRow="CreationDate" msprop:Generator_ColumnPropNameInTable="CreationDateColumn" msprop:Generator_ColumnVarNameInTable="columnCreationDate" msprop:Generator_UserColumnName="CreationDate" type="xs:dateTime" />
+              <xs:element name="FcsRunPath" msprop:Generator_ColumnPropNameInRow="FcsRunPath" msprop:Generator_ColumnPropNameInTable="FcsRunPathColumn" msprop:Generator_ColumnVarNameInTable="columnFcsRunPath" msprop:Generator_UserColumnName="FcsRunPath">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:FullFcsRunsTable" />
+      <xs:field xpath="mstns:FullFcsRunsTableId" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

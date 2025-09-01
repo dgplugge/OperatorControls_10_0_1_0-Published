@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{EC5655DF-E326-4AFF-9903-A980EB47C95F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ProtocolEditorPresenter</RootNamespace>
+    <AssemblyName>ProtocolEditorPresenter</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>ProtocolEditorPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>ProtocolEditorPresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="ProtocolEditorPresenter.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DGVPrinter\DGVPrinter.csproj">
+      <Project>{95052b9c-3dc0-4f9b-bf1c-65e90c00feae}</Project>
+      <Name>DGVPrinter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsRunServerLibrary\FcsRunServerLibrary.vbproj">
+      <Project>{8ef2466a-bf8d-4f96-b838-bbf63d8c92d2}</Project>
+      <Name>FcsRunServerLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FCS_Classes\FCS_Classes.vbproj">
+      <Project>{b2f593be-ced0-4bfe-87ef-46d85c2d2770}</Project>
+      <Name>FCS_Classes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupDatabase\FlowLabGroupDatabase.vbproj">
+      <Project>{354228D2-4107-470E-9C74-C28E67BFDD12}</Project>
+      <Name>FlowLabGroupDatabase</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FreeSpireModel\FreeSpireModel.vbproj">
+      <Project>{04a8ef25-20b5-4b4d-a14b-b4a3badec018}</Project>
+      <Name>FreeSpireModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HelperClasses\HelperClasses.vbproj">
+      <Project>{B08403E2-A086-4E89-B2A3-D6F84DB67261}</Project>
+      <Name>HelperClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsProtocolLibrary\FcsProtocolLibrary.vbproj">
+      <Project>{41540A02-DDFC-4EEA-85D4-BDE6BEE3D833}</Project>
+      <Name>FcsProtocolLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupLibrary\FlowLabGroupLibrary.vbproj">
+      <Project>{50C1F76F-A338-482E-B2F6-2CDBB0DB43EC}</Project>
+      <Name>FlowLabGroupLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProtocolEditorNonMicrosoftModel\ProtocolEditorNonMicrosoftModel.vbproj">
+      <Project>{2217c4d8-6418-4186-8f3f-df95d2b52cc0}</Project>
+      <Name>ProtocolEditorNonMicrosoftModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ProtocolEditorView\ProtocolEditorView.vbproj">
+      <Project>{6E5BB836-C82A-43A9-9E3A-5A59F900BEFA}</Project>
+      <Name>ProtocolEditorView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServerConfigLibrary\ServerConfigLibrary.vbproj">
+      <Project>{d1705795-d107-46f5-bda1-c0507f5adc93}</Project>
+      <Name>ServerConfigLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SoftwarePackages\SoftwarePackages.vbproj">
+      <Project>{3023a342-ff05-4950-955b-49fa5ccfceda}</Project>
+      <Name>SoftwarePackages</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

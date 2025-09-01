@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework> 
+
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <WarnOn>3390;$(WarnOn)</WarnOn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="FsFcsFileOpt.fs">
+      <CustomToolNamespace>FsFlowDataNETModel</CustomToolNamespace>
+    </Compile>
+    <Compile Include="FsFcsFile.fs">
+      <CustomToolNamespace>FsFlowDataNETModel</CustomToolNamespace>
+    </Compile>
+    <Compile Include="FsFcsFileInfo.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Update="FSharp.Core" Version="8.0.300" />
+  </ItemGroup>
+</Project>

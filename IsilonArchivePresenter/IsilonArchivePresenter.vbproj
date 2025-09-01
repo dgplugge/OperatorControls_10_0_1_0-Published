@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{8FC55214-9D75-414F-85A3-0CDA123C5A17}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>IsilonArchivePresenter</RootNamespace>
+    <AssemblyName>IsilonArchivePresenter</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>IsilonArchivePresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>IsilonArchivePresenter.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IsilonArchivePresenter.vb" />
+    <Compile Include="IsilonTestPresenter.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PersistentXmlList.vb" />
+    <Compile Include="RestorePresenter.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DBAccessModel\DBAccessModel.vbproj">
+      <Project>{9f3db4fa-d99e-410c-a181-af63316c9c64}</Project>
+      <Name>DBAccessModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaLibrary\DivaLibrary.vbproj">
+      <Project>{2718baa3-e16c-4219-b231-cd08ebcbef82}</Project>
+      <Name>DivaLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsFileInfo\FcsFileInfo.vbproj">
+      <Project>{e0667793-1a72-47a5-9b4e-a86565ead403}</Project>
+      <Name>FcsFileInfo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FCS_Classes\FCS_Classes.vbproj">
+      <Project>{b2f593be-ced0-4bfe-87ef-46d85c2d2770}</Project>
+      <Name>FCS_Classes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FlowLabGroupLibrary\FlowLabGroupLibrary.vbproj">
+      <Project>{50c1f76f-a338-482e-b2f6-2cdbb0db43ec}</Project>
+      <Name>FlowLabGroupLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HelperClasses\HelperClasses.vbproj">
+      <Project>{B08403E2-A086-4E89-B2A3-D6F84DB67261}</Project>
+      <Name>HelperClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaArchiveModel\DivaArchiveModel.vbproj">
+      <Project>{EC0C153B-1DF4-49B2-99F6-80A87ECFB26D}</Project>
+      <Name>DivaArchiveModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaDVDPresenter\DivaDVDPresenter.vbproj">
+      <Project>{1C3C77F4-BFEF-4AC5-ACAC-9955B97E8E05}</Project>
+      <Name>DivaDVDPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaExperConfigModel\DivaExperConfigModel.vbproj">
+      <Project>{d2c3634f-6929-4973-96e3-f2586cc36ead}</Project>
+      <Name>DivaExperConfigModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DivaLocatePresenter\DivaLocatePresenter.vbproj">
+      <Project>{F3A6792D-631E-4215-9FE8-006C4509057E}</Project>
+      <Name>DivaLocatePresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FcsRunConfigModel\FcsRunConfigModel.vbproj">
+      <Project>{de0caa77-2a1f-4bea-9ea7-1cddcece55db}</Project>
+      <Name>FcsRunConfigModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonArchiveView\IsilonArchiveView.vbproj">
+      <Project>{8126c437-4b56-4185-9b33-c9468ef63405}</Project>
+      <Name>IsilonArchiveView</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonDatabaseModel\IsilonDatabaseModel.vbproj">
+      <Project>{f5d2d2ae-6568-445b-acf0-81f7793c7d48}</Project>
+      <Name>IsilonDatabaseModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IsilonModel\IsilonModel.vbproj">
+      <Project>{05befe0c-f8c6-4528-8e16-cceddfb2290f}</Project>
+      <Name>IsilonModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LocalConfigDatabase\LocalConfigDatabase.vbproj">
+      <Project>{2de5f1e8-e41a-4711-93ac-db0d7952b45c}</Project>
+      <Name>LocalConfigDatabase</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServerConfigLibrary\ServerConfigLibrary.vbproj">
+      <Project>{d1705795-d107-46f5-bda1-c0507f5adc93}</Project>
+      <Name>ServerConfigLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServerShareConfigModel\ServerShareConfigModel.vbproj">
+      <Project>{5eafa60e-3f0c-4d1c-9f23-ce8a375334be}</Project>
+      <Name>ServerShareConfigModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SoftwarePackages\SoftwarePackages.vbproj">
+      <Project>{3023a342-ff05-4950-955b-49fa5ccfceda}</Project>
+      <Name>SoftwarePackages</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UtilityHubClass\UtilityHubClass.vbproj">
+      <Project>{5f6a1a7f-dd41-428e-b592-681d23753b3f}</Project>
+      <Name>UtilityHubClass</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

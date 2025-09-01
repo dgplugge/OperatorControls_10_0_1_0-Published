@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6677C409-6575-462D-8F43-19B0CA168900}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Form_Class</RootNamespace>
+    <AssemblyName>Form Class</AssemblyName>
+    <MyType>Windows</MyType>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <PublishUrl>http://localhost/Form Class/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Form Class.xml</DocumentationFile>
+    <DefineConstants>_MYFORMS=True</DefineConstants>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Form Class.xml</DocumentationFile>
+    <DefineConstants>_MYFORMS=True</DefineConstants>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ColorChangedEventArgs.vb" />
+    <Compile Include="frmColorChooser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ColorWheel.vb" />
+    <Compile Include="frmAuth.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmColorTable.designer.vb">
+      <DependentUpon>frmColorTable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmColorTable.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmData.designer.vb">
+      <DependentUpon>frmData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDerivedData.Designer.vb">
+      <DependentUpon>frmDerivedData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDerivedData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDGVForm.Designer.vb">
+      <DependentUpon>frmDGVForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDGVForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEFL.designer.vb">
+      <DependentUpon>frmEFL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEFL.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHeader.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImpersonate.Designer.vb">
+      <DependentUpon>frmImpersonate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmImpersonate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintDG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRuns.designer.vb">
+      <DependentUpon>frmRuns.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRuns.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSettings.Designer.vb">
+      <DependentUpon>frmSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSort.designer.vb">
+      <DependentUpon>frmSort.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSort.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProtocol.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmVerify.Designer.vb">
+      <DependentUpon>frmVerify.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmVerify.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmVMS.Designer.vb">
+      <DependentUpon>frmVMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmVMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SpinningProgress.designer.vb">
+      <DependentUpon>SpinningProgress.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SpinningProgress.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="VMSAccess.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmColorChooser.resx">
+      <DependentUpon>frmColorChooser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAuth.resx">
+      <DependentUpon>frmAuth.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmColorTable.resx">
+      <DependentUpon>frmColorTable.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmData.resx">
+      <DependentUpon>frmData.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDerivedData.resx">
+      <DependentUpon>frmDerivedData.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDGVForm.resx">
+      <DependentUpon>frmDGVForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEFL.resx">
+      <DependentUpon>frmEFL.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHeader.resx">
+      <DependentUpon>frmHeader.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmImpersonate.resx">
+      <DependentUpon>frmImpersonate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintDG.resx">
+      <DependentUpon>frmPrintDG.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRuns.resx">
+      <DependentUpon>frmRuns.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSettings.resx">
+      <DependentUpon>frmSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSort.resx">
+      <DependentUpon>frmSort.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProtocol.resx">
+      <DependentUpon>frmProtocol.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmVerify.resx">
+      <DependentUpon>frmVerify.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmVMS.resx">
+      <DependentUpon>frmVMS.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpinningProgress.resx">
+      <DependentUpon>SpinningProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DGVPrinter\DGVPrinter.csproj">
+      <Project>{95052b9c-3dc0-4f9b-bf1c-65e90c00feae}</Project>
+      <Name>DGVPrinter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FCS_Classes\FCS_Classes.vbproj">
+      <Project>{b2f593be-ced0-4bfe-87ef-46d85c2d2770}</Project>
+      <Name>FCS_Classes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HelperClasses\HelperClasses.vbproj">
+      <Project>{B08403E2-A086-4E89-B2A3-D6F84DB67261}</Project>
+      <Name>HelperClasses</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.VisualBasic.PowerPacks.10.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft Visual Basic PowerPacks 10.0</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

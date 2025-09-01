@@ -1,0 +1,87 @@
+2/8/2022 10:10:30 AM	This log contains information about the import schema operation into project 'DBPlayGroundDevelopment' on computer 'NCIDT-P180-V' by user 'plugged'.
+2/8/2022 10:10:31 AM	Import of database schema has started.
+2/8/2022 10:10:37 AM	Gathering database credentials
+2/8/2022 10:10:37 AM	Gathering database options
+2/8/2022 10:10:37 AM	Gathering generic database scoped configuration option
+2/8/2022 10:10:37 AM	Gathering users
+2/8/2022 10:10:37 AM	Gathering roles
+2/8/2022 10:10:37 AM	Gathering application roles
+2/8/2022 10:10:37 AM	Gathering role memberships
+2/8/2022 10:10:37 AM	Gathering filegroups
+2/8/2022 10:10:37 AM	Gathering full-text catalogs
+2/8/2022 10:10:37 AM	Gathering assemblies
+2/8/2022 10:10:37 AM	Gathering certificates
+2/8/2022 10:10:37 AM	Gathering asymmetric keys
+2/8/2022 10:10:37 AM	Gathering symmetric keys
+2/8/2022 10:10:37 AM	Gathering encrypted symmetric keys
+2/8/2022 10:10:37 AM	Gathering schemas
+2/8/2022 10:10:37 AM	Gathering XML schema collections
+2/8/2022 10:10:37 AM	Gathering user-defined data types
+2/8/2022 10:10:37 AM	Gathering user-defined types
+2/8/2022 10:10:37 AM	Gathering table types
+2/8/2022 10:10:37 AM	Gathering unique keys for table types
+2/8/2022 10:10:37 AM	Gathering primary keys for table types
+2/8/2022 10:10:37 AM	Gathering indexes for table types
+2/8/2022 10:10:37 AM	Gathering check constraints for table types
+2/8/2022 10:10:37 AM	Gathering default constraints for table types
+2/8/2022 10:10:37 AM	Gathering partition functions
+2/8/2022 10:10:37 AM	Gathering partition schemes
+2/8/2022 10:10:37 AM	Gathering functions
+2/8/2022 10:10:37 AM	Gathering encrypted functions
+2/8/2022 10:10:37 AM	Gathering aggregates
+2/8/2022 10:10:37 AM	Gathering procedures
+2/8/2022 10:10:38 AM	Gathering encrypted procedures
+2/8/2022 10:10:38 AM	Gathering tables
+2/8/2022 10:10:38 AM	Gathering primary keys
+2/8/2022 10:10:38 AM	Gathering unique constraints
+2/8/2022 10:10:38 AM	Gathering foreign keys
+2/8/2022 10:10:38 AM	Gathering default constraints
+2/8/2022 10:10:38 AM	Gathering check constraints
+2/8/2022 10:10:38 AM	Gathering views
+2/8/2022 10:10:38 AM	Gathering encrypted views
+2/8/2022 10:10:38 AM	Gathering indexes
+2/8/2022 10:10:38 AM	Gathering statistics
+2/8/2022 10:10:38 AM	Gathering full-text index stoplists
+2/8/2022 10:10:38 AM	Gathering search property lists
+2/8/2022 10:10:38 AM	Gathering search properties
+2/8/2022 10:10:38 AM	Gathering full-text indexes
+2/8/2022 10:10:38 AM	Gathering column store indexes
+2/8/2022 10:10:38 AM	Gathering spatial indexes
+2/8/2022 10:10:38 AM	Gathering XML indexes
+2/8/2022 10:10:38 AM	Gathering Selective XML indexes
+2/8/2022 10:10:38 AM	Gathering encrypted triggers
+2/8/2022 10:10:38 AM	Gathering triggers
+2/8/2022 10:10:38 AM	Gathering encrypted and clr ddl triggers
+2/8/2022 10:10:38 AM	Gathering ddl triggers
+2/8/2022 10:10:38 AM	Creating edge constraints
+2/8/2022 10:10:38 AM	Gathering synonyms
+2/8/2022 10:10:38 AM	Gathering defaults
+2/8/2022 10:10:38 AM	Gathering data constraint uddt bindings
+2/8/2022 10:10:38 AM	Gathering rules
+2/8/2022 10:10:38 AM	Gathering data constraint uddt bindings
+2/8/2022 10:10:38 AM	Gathering message types
+2/8/2022 10:10:38 AM	Gathering queues
+2/8/2022 10:10:38 AM	Gathering contracts
+2/8/2022 10:10:38 AM	Gathering services
+2/8/2022 10:10:38 AM	Gathering event notifications
+2/8/2022 10:10:38 AM	Gathering remote service bindings
+2/8/2022 10:10:38 AM	Gathering broker priorities
+2/8/2022 10:10:38 AM	Gathering signatures
+2/8/2022 10:10:38 AM	Gathering data compression options
+2/8/2022 10:10:38 AM	Gathering sequence types
+2/8/2022 10:10:38 AM	Gathering security policies
+2/8/2022 10:10:38 AM	Gather column encryption keys
+2/8/2022 10:10:38 AM	Gathering column master keys
+2/8/2022 10:10:38 AM	Gathering external data sources
+2/8/2022 10:10:38 AM	Gathering external file formats
+2/8/2022 10:10:38 AM	Gathering external tables
+2/8/2022 10:10:38 AM	Gathering extended properties
+2/8/2022 10:10:38 AM	Gathering assemblies
+2/8/2022 10:10:38 AM	Gathering credentials
+2/8/2022 10:10:38 AM	Gathering logins
+2/8/2022 10:10:38 AM	Gathering server audits
+2/8/2022 10:10:39 AM	Scanning project for duplicate elements
+2/8/2022 10:10:40 AM	Finished duplicate element processing
+2/8/2022 10:10:41 AM	Finished importing database.
+2/8/2022 10:10:41 AM	A summary of the import was saved to the following location: D:\All Projects\Weekly\20220208\operatorcontrols1.0.0.5 updated\DBPlayGroundDevelopment\Import Schema Logs\DBPlayGroundDevelopm_20220208031030.log
+2/8/2022 10:10:41 AM	Click Finish to continue...

@@ -1,0 +1,26 @@
+﻿# Build output / VS caches
+bin/
+obj/
+.vs/
+[Bb]uild/
+[Ll]og/
+TestResults/
+*.trx
+*.coverage*
+*.user
+*.suo
+
+# NuGet
+packages/
+*.nupkg
+
+# ClickOnce / publish artifacts
+**/publish/
+**/Application Files/
+
+# Misc database & OS files
+*.dbmdl
+*.mdf
+*.ldf
+Thumbs.db
+.DS_Store

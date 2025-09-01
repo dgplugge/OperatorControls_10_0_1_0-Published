@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>FcsRunWatcherConsole</RootNamespace>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.5" />
+    <PackageReference Include="Topshelf" Version="4.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DBAccessModel\DBAccessModel.vbproj" />
+    <ProjectReference Include="..\DBConnectionModel\DBConnectionModel.vbproj" />
+    <ProjectReference Include="..\DBTableClasses\DBTableClasses.vbproj" />
+    <ProjectReference Include="..\FcsRunWatcherCoreModel\FcsRunWatcherCoreModel.vbproj" />
+  </ItemGroup>
+
+</Project>
