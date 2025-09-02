@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="MVP Architecture" id="mvp-arch">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Main -->
+        <mxCell id="main" value="Main (AAA*)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="80" width="200" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Presenter / Controller -->
+        <mxCell id="presenter" value="Presenter / Controller" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Model -->
+        <mxCell id="model" value="Model (Domain)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- View -->
+        <mxCell id="view" value="View (WinForms + XView DTOs)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="520" y="320" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Data Ports -->
+        <mxCell id="ports" value="Data Ports (Repositories, AD Sync, Transfer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="440" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Infrastructure -->
+        <mxCell id="infra" value="Infrastructure (Database, Isilon)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce5ff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="560" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" edge="1" parent="1" source="main" target="presenter">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="presenter" target="model">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="presenter" target="view">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="model" target="ports">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ports" target="infra">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
